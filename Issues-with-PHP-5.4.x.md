@@ -1,0 +1,1 @@
+While the latest development branch here supports versions of PHP < 5.5.0, the module 
